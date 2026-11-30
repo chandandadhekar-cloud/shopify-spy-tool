@@ -1,0 +1,10 @@
+title: Shopify Spy Tool
+description: Free open source Shopify spy tool. Scrape any Shopify store's products to CSV, download images, detect the theme and apps.
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false

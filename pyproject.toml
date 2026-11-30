@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shopify-spy-tool"
+version = "1.0.0"
+description = "Shopify spy tool and scraper: export any Shopify store's products to CSV, download images, detect theme and apps."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = [
+  "shopify", "shopify-spy", "shopify-scraper", "shopify-theme-detector", "shopify-app-detector",
+  "shopify-product-export", "shopify-csv", "dropshipping", "competitor-research", "ecommerce",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Office/Business",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/chandandadhekar-cloud/shopify-spy-tool"
+"No-code Chrome extension" = "https://chromewebstore.google.com/detail/orbitags-shopify-product/ccbmjjcmoaiiebhodnmjekhbmgcakjhb?utm_source=github&utm_medium=pypi&utm_campaign=shopify-spy-tool"
+
+[project.scripts]
+shopify-spy = "shopify_spy_tool.cli:main"
+
+[tool.setuptools]
+packages = ["shopify_spy_tool"]
