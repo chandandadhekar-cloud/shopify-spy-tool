@@ -1,7 +1,7 @@
 # Shopify Spy Tool: Shopify Scraper, Theme Detector and App Detector
 
 [![tests](https://github.com/chandandadhekar-cloud/shopify-spy-tool/actions/workflows/tests.yml/badge.svg)](https://github.com/chandandadhekar-cloud/shopify-spy-tool/actions/workflows/tests.yml)
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -40,7 +40,7 @@ shopify-spy spy allbirds.com
 
 ## Install
 
-Python 3.9 or newer.
+Python 3.10 or newer.
 
 ```bash
 pip install git+https://github.com/chandandadhekar-cloud/shopify-spy-tool

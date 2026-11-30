@@ -7,7 +7,7 @@ name = "shopify-spy-tool"
 version = "1.0.0"
 description = "Shopify spy tool and scraper: export any Shopify store's products to CSV, download images, detect theme and apps."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 keywords = [
   "shopify", "shopify-spy", "shopify-scraper", "shopify-theme-detector", "shopify-app-detector",
